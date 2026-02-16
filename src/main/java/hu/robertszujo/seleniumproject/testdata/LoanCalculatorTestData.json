@@ -1,0 +1,67 @@
+{
+  "loanCalculatorFormValid_ShouldCalculateAndDisplayResult": {
+    "propertyValue": 10000000,
+    "age": 35,
+    "householdIncome": 350000,
+    "singleEarner": true,
+    "repayments": 1000,
+    "overdraftCreditLimit": 5000
+  },
+
+
+
+
+
+  "propertyValueFieldIsSet_InvalidUnderMinimum": {
+    "propertyValue": 0
+  },
+  "ageFieldIsSet_ShouldBeAbove18": {
+    "age": 12
+  },
+  "ageFieldIsSet_ShouldBeBelow65": {
+    "age": 66
+  },
+  "householdIncomeSingleEarnerFieldIsSet_InvalidUnderMinimumAmount": {
+    "householdIncome": 192000
+  },
+  "householdIncomeMultiEarnerFieldIsSet_InvalidUnderMinimumAmount": {
+    "singleEarner": false,
+    "householdIncome": 192000
+  },
+  "repaymentAmountRatioToIncomeBelow500k_ShouldBeMaximum50Percentage": {
+    "householdIncome": 300000,
+    "repayments": 150000
+  },
+  "repaymentAmountRatioToIncomeAbove500k_ShouldBeMaximum60Percentage": {
+    "householdIncome": 600000,
+    "repayments": 400000
+  },
+
+
+
+
+
+
+
+  "propertyValueIncreased_ShouldIncreaseMaxLoan": {
+    "propertyValue": 6000000,
+    "householdIncome": 400000,
+    "age": 30
+  },
+  "householdIncomeIncreased_ShouldIncreaseMaxLoan": {
+    "propertyValue": 6000000,
+    "householdIncome": 400000,
+    "age": 30
+  },
+  "repaymentIncreased_ShouldDecreaseMaxLoan": {
+    "propertyValue": 6000000,
+    "householdIncome": 400000,
+    "age": 30,
+    "repayments": 10000
+  },
+  "checkLoanInsuranceCheckbox_ShouldDecreaseTHM": {
+    "propertyValue": 6000000,
+    "householdIncome": 400000,
+    "age": 30
+  }
+}
